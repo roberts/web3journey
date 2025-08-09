@@ -4,8 +4,12 @@ use Illuminate\Support\Facades\Route;
 use Livewire\Volt\Volt;
 
 Route::get('/', function () {
-    return view('welcome');
+    return view('homepage');
 })->name('home');
+
+Route::get('/article', function () {
+    return view('article');
+})->name('article');
 
 Route::view('dashboard', 'dashboard')
     ->middleware(['auth', 'verified'])
